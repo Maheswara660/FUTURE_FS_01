@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="12" fill="url(#gcBg)"/>
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="800" height="38" fill="#1e1b4b"/>
+  <circle cx="24" cy="19" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="19" r="6" fill="#10b981"/>
+  <text x="400" y="23" fill="#a78bfa" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Student Grade Calculator | Kotlin &amp; Jetpack Compose</text>
+
+  <!-- Mobile Device Outline -->
+  <g transform="translate(260, 50)">
+    <rect x="0" y="0" width="280" height="420" rx="24" fill="#090d16" stroke="#a78bfa" stroke-width="3"/>
+    
+    <!-- App Screen -->
+    <rect x="12" y="30" width="256" height="360" rx="14" fill="#1e1b4b"/>
+    
+    <!-- Top Bar -->
+    <rect x="12" y="30" width="256" height="44" fill="#312e81"/>
+    <text x="32" y="58" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">CGPA Calculator</text>
+
+    <!-- CGPA Result Card -->
+    <rect x="24" y="90" width="232" height="90" rx="12" fill="#4338ca"/>
+    <text x="40" y="115" fill="#c7d2fe" font-family="sans-serif" font-size="11">Current Overall CGPA</text>
+    <text x="40" y="155" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="bold">9.24 / 10</text>
+    <rect x="180" y="125" width="60" height="24" rx="12" fill="#10b981"/>
+    <text x="210" y="141" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">GRADE A+</text>
+
+    <!-- Semester Course List -->
+    <rect x="24" y="200" width="232" height="40" rx="8" fill="#312e81"/>
+    <text x="36" y="224" fill="#ffffff" font-family="sans-serif" font-size="11">Data Structures &amp; Algo</text>
+    <text x="230" y="224" fill="#a78bfa" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="end">Grade: O</text>
+
+    <rect x="24" y="250" width="232" height="40" rx="8" fill="#312e81"/>
+    <text x="36" y="274" fill="#ffffff" font-family="sans-serif" font-size="11">Database Systems</text>
+    <text x="230" y="274" fill="#a78bfa" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="end">Grade: A+</text>
+
+    <rect x="24" y="300" width="232" height="40" rx="8" fill="#312e81"/>
+    <text x="36" y="324" fill="#ffffff" font-family="sans-serif" font-size="11">Operating Systems</text>
+    <text x="230" y="324" fill="#a78bfa" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="end">Grade: A+</text>
+  </g>
+</svg>

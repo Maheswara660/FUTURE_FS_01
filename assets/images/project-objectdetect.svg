@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#141c2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="12" fill="url(#aiBg)"/>
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="800" height="38" fill="#111929"/>
+  <circle cx="24" cy="19" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="19" r="6" fill="#10b981"/>
+  <text x="400" y="23" fill="#00f2fe" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Object Detection in Images | OpenCV &amp; Python AI</text>
+
+  <!-- Image Viewport Canvas -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="700" height="400" rx="10" fill="#0d1322" stroke="#1e293b" stroke-width="2"/>
+    
+    <!-- Grid Overlay -->
+    <path d="M 0 100 H 700 M 0 200 H 700 M 0 300 H 700 M 175 0 V 400 M 350 0 V 400 M 525 0 V 400" stroke="#00f2fe" stroke-width="1" opacity="0.1"/>
+
+    <!-- Detected Object 1: Person Silhouette -->
+    <g transform="translate(100, 80)">
+      <rect x="0" y="0" width="160" height="260" rx="4" fill="none" stroke="#00f2fe" stroke-width="2.5" stroke-dasharray="8 4"/>
+      <rect x="0" y="-22" width="110" height="22" rx="4" fill="#00f2fe"/>
+      <text x="8" y="-6" fill="#090d16" font-family="monospace" font-size="11" font-weight="bold">Person: 98.4%</text>
+      
+      <!-- Internal Bounding Points -->
+      <circle cx="0" cy="0" r="4" fill="#00f2fe"/>
+      <circle cx="160" cy="0" r="4" fill="#00f2fe"/>
+      <circle cx="0" cy="260" r="4" fill="#00f2fe"/>
+      <circle cx="160" cy="260" r="4" fill="#00f2fe"/>
+    </g>
+
+    <!-- Detected Object 2: Car Silhouette -->
+    <g transform="translate(340, 140)">
+      <rect x="0" y="0" width="280" height="200" rx="4" fill="none" stroke="#10b981" stroke-width="2.5"/>
+      <rect x="0" y="-22" width="120" height="22" rx="4" fill="#10b981"/>
+      <text x="8" y="-6" fill="#090d16" font-family="monospace" font-size="11" font-weight="bold">Vehicle: 96.8%</text>
+      
+      <!-- Corners -->
+      <circle cx="0" cy="0" r="4" fill="#10b981"/>
+      <circle cx="280" cy="0" r="4" fill="#10b981"/>
+      <circle cx="0" cy="200" r="4" fill="#10b981"/>
+      <circle cx="280" cy="200" r="4" fill="#10b981"/>
+    </g>
+  </g>
+</svg>
